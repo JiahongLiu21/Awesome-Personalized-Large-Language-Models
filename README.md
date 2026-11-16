@@ -141,6 +141,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *CoSteer* | CoSteer: Collaborative Decoding-Time Personalization via Local Delta Steering | Arxiv'25 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2507.04756) |
 | *Fints* | Fints: Efficient Inference-Time Personalization for LLMs with Fine-Grained Instance-Tailored Steering | Arxiv'25 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/pdf/2510.27206) [![Github](https://img.shields.io/github/stars/KounianhuaDu/Fints.svg?style=social&label=Github)](https://github.com/KounianhuaDu/Fints) |
 | *SteerX* | SteerX: Disentangled Steering for LLM Personalization | Arxiv'25 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/pdf/2510.22256) |
+| *UPSHIFT* | UPSHIFT: User Preference Steering from Human-AI Interaction Feedback Traces | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.02667) |
 
 
 ## Personalized Adaptation
@@ -249,6 +250,11 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *CARD* | CARD: Cluster-level Adaptation with Reward-guided Decoding for Personalized Text Generation | EMNLP'26 Findings | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2601.06352) |
 | *VRF* | Uncertainty-Aware Variational Reward Factorization via Probabilistic Preference Bases for LLM Personalization | COLM'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2604.00997) [![Github](https://img.shields.io/github/stars/Gyu-Seok-Lee/VRF_COLM26.svg?style=social&label=Github)](https://github.com/Gyu-Seok-Lee/VRF_COLM26) |
 | *Jev-DLC* | Jev-DLC: Decision-Level Continual Learning from Typed Feedback | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.31521) |
+| *PEARL (Preference Drift)* | PEARL: Prediction Error-Adaptive Regularized Learning for Selective Forgetting under Partial Preference Drift | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.05842) |
+| *MATO* | MATO: Multi-objective Personalized Alignment with Test-time Optimization for Large Language Models | NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2605.25342) [![Github](https://img.shields.io/github/stars/RManLuo/MATO.svg?style=social&label=Github)](https://github.com/RManLuo/MATO) |
+| *MoF* | MoF: Preference-Aware Mixture Modeling for Black-Box LLM Personalization | EMNLP'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://aclanthology.org/2026.emnlp-main.533/) |
+| *VAC* | Learning from Natural Language Feedback for Personalized Question Answering | SIGIR'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://doi.org/10.1145/3805712.3809747) |
+| *FSPO* | FSPO: Few-Shot Optimization of Synthetic Preferences Personalizes to Real Users | ICLR'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://openreview.net/forum?id=SzEc5fSBXv) |
 
 
 ## System (Agent)
@@ -276,6 +282,8 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *PAMO / MediateRec* | Personal-Agent Mediated Recommendation with Cross-Platform User History | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.07588) |
 | *Personalization Matters* | Personalization Matters: Long-Horizon Conversation Agent with User-Centric Information in Online Shopping Interactions | AACL-IJCNLP'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.11375) [![Github](https://img.shields.io/github/stars/RenaGao/Multimodel_RAG_Indexing.svg?style=social&label=Github)](https://github.com/RenaGao/Multimodel_RAG_Indexing) |
 | *MixUA*, *CrossLearnBench* | Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.10439) |
+| *EvoMemState* | EvoMemState: Evolving Memory State for Personal Agents | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.03743) [![Github](https://img.shields.io/github/stars/XMUDeepLIT/EvoMemState.svg?style=social&label=Github)](https://github.com/XMUDeepLIT/EvoMemState) |
+| *Pulse* | Pulse: Long-Horizon Tasks Need Streaming Personalization | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.00988) |
 
 
 ### Model Selection / Routing
@@ -391,6 +399,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *PrefDiag-Bench* | Diagnosing Personalization Failures in Mobile GUI Agents | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.30573) |
 | *CIDER* | CIDER: A Dataset of Contextual Disclosure Boundaries for Privacy Preference Alignment | COLM'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2608.09164) [![Github](https://img.shields.io/github/stars/PEACH-Research-Lab/CIDER.svg?style=social&label=Github)](https://github.com/PEACH-Research-Lab/CIDER) |
 | *MemBubble* | MemBubble: Benchmarking How Agent Memory Shapes LLM Response Diversity | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.25127) |
+| *P-ContextBench* | P-ContextBench: From Personal Fact Recall to Personalized Agent Behavior | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.40959) |
 
 
 ## Applications
@@ -406,6 +415,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *PsyEvo* | PsyEvo: A Personalized Counseling Agent That Self-Evolves at Test Time | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.02885) | Healthcare |
 | *PEARL (Image Generation)* | Personalized Image Generation with Reasoning and Reflection | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.00737) | Image Generation |
 | *PREFER* | PREFER: Personalized Review Summarization with Online Preference Learning | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2605.05911) | Review Summarization |
+| *TIGER* | TIGER: Learning from Researcher Taste to Generate Tailored Research Ideas | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.02234) | Research Ideation |
 
 ## Related Workshops
 
