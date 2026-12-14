@@ -107,6 +107,8 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *PURPLE* | Optimizing User Profiles via Contextual Bandits for Retrieval-Augmented LLM Personalization | ACL'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://aclanthology.org/2026.acl-long.1467/) |
 | *PBR* | Personalize Before Retrieve: LLM-based Personalized Query Expansion for User-Centric Retrieval | AAAI'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://ojs.aaai.org/index.php/AAAI/article/view/38679) [![Github](https://img.shields.io/github/stars/Zhang-Yingyi/PBR-code.svg?style=social&label=Github)](https://github.com/Zhang-Yingyi/PBR-code) |
 | *PR2* | Learning to Reason for Multi-Step Retrieval of Personal Context in Personalized Question Answering | SIGIR'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2602.19317) |
+| *TransMem* | TransMem: Transition-Aware Retrieval for Evolving Personal Memory | NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.10683) |
+| *Changing-Preference Retrieval* | Memory Retrieval for Changing Preferences | NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2606.02976) |
 
 
 
@@ -260,6 +262,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *FSPO* | FSPO: Few-Shot Optimization of Synthetic Preferences Personalizes to Real Users | ICLR'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://openreview.net/forum?id=SzEc5fSBXv) |
 | *MPG-DPO* | Sample-efficient Personalization of Large Language Model Alignment with Multidimensional User Preference Data | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.22210) |
 | *Personalized Value Alignment* | Personalized Alignment of Language Models with Human Value Profiles | EMNLP'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://aclanthology.org/2026.emnlp-main.1600/) |
+| *BluePen* | Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2612.17625) |
 
 
 ## System (Agent)
@@ -291,6 +294,8 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *Pulse* | Pulse: Long-Horizon Tasks Need Streaming Personalization | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.00988) |
 | *AutoPersona* | AutoPersona: Continuous Personalization Injection for Long-Horizon Tasks | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.36908) |
 | *Coco / Deep Personalization* | Deep Personalization: Continuous Context Observation for Local Proactive Agents | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.13457) |
+| *STRATA* | STRATA: Spatiotemporal Alignment of Agentic Memory for Long-Horizon Preference Tracking | CL4FM Workshop @ NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/strata.pdf) |
+| *PUMA (User-State Modeling)* | Know You Before You Speak: User-State Modeling for LLM Personalization in Multi-Turn Conversation | NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2605.24647) |
 
 
 ### Model Selection / Routing
@@ -298,7 +303,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | Method | Paper Title | Published At | Link |
 | :----: | :---------: | :----------: | :--: |
 | *PEARL (Edge LLM Selection)* | PEARL: Profile-based Explainable Agent for Edge LLM Recommendation via Latent Decomposition | SIGIR'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://doi.org/10.1145/3805712.3809957) |
-| *User-by-Prompt Routing* | The Value of Personalization in Large Language Model Responses | Working Paper'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://andreyfradkin.com/assets/personalizedllms.pdf) |
+| *User-by-Prompt Routing* | The Value of Personalization in Large Language Model Responses | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.37536) |
 
 
 ## Trustworthiness
@@ -341,6 +346,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *Longitudinal Personalization* | Tailored to you: longitudinal effects of personalising language models | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2609.20077) |
 | *User-Governed Personalization* | LLM Agents Enable User-Governed Personalization Beyond Platform Boundaries | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2605.09794) |
 | *Wrong-User Control* | Not Your Diary, Just Your Topic: Grading the Wrong-User Control | PALM Workshop @ NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.09609) |
+| *Stated vs. Revealed Preferences* | Does Eliciting Preferences Personalize? Stated vs Revealed LLM Attribute Priorities in Human-LLM Interaction | IUI'27 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2612.01609) |
 
 ## Metric
 
@@ -399,7 +405,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *MultiSessionCollab* | MultiSessionCollab: Learning User Preferences with Memory to Improve Long-Term Collaboration | EMNLP'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2601.02702) |
 | *PRAGMA* | PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations | EMNLP'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2609.09664) |
 | *ColdChat* | ColdChat: benchmarking large language model personalization using limited real-user interaction history | Frontiers of Computer Science'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://link.springer.com/article/10.1007/s11704-026-51716-6) |
-| *RPEval* | How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2601.16621) [![Github](https://img.shields.io/github/stars/XueyangFeng/RPEval.svg?style=social&label=Github)](https://github.com/XueyangFeng/RPEval) |
+| *RPEval* | How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants | NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2601.16621) [![Github](https://img.shields.io/github/stars/XueyangFeng/RPEval.svg?style=social&label=Github)](https://github.com/XueyangFeng/RPEval) |
 | *APeB* | APeB: Benchmarking Personalization Ability of Large Language Model Agents | EMNLP'26 Findings | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2607.03162) |
 | *Behavior2Trip* | Behavior2Trip: Towards Personalized Travel Planning via User Behavior Trajectory | EMNLP'26 Findings | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2608.26807) [![Github](https://img.shields.io/github/stars/BUAA-IRIP-LLM/Behavior2Trip.svg?style=social&label=Github)](https://github.com/BUAA-IRIP-LLM/Behavior2Trip) |
 | *Latent Information Discovery* | Do LLMs Recognize Your Latent Preferences? A Benchmark for Latent Information Discovery in Personalized Interaction | COLM'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2510.17132) |
@@ -413,6 +419,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *PULSE (Language Selection)* | Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs | EACL'27 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.35594) |
 | *HorizonBench* | HorizonBench: Long-Horizon Personalization with Evolving Preferences | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2604.17283) |
 | *CoPA* | CoPA: Benchmarking Personalized Question Answering with Data-Informed Cognitive Factors | ACL'26 Findings | [![Paper](https://img.shields.io/badge/Paper-blue)](https://aclanthology.org/2026.findings-acl.737/) |
+| *JARVIS-Bench* | JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces | NeurIPS'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.40844) |
 
 
 ## Applications
@@ -429,6 +436,7 @@ This repository focuses on personalized large language models (LLMs) that levera
 | *PEARL (Image Generation)* | Personalized Image Generation with Reasoning and Reflection | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2610.00737) | Image Generation |
 | *PREFER* | PREFER: Personalized Review Summarization with Online Preference Learning | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2605.05911) | Review Summarization |
 | *TIGER* | TIGER: Learning from Researcher Taste to Generate Tailored Research Ideas | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.02234) | Research Ideation |
+| *TRACE* | Personalized Language Models for One-to-Many Private Communications | arXiv'26 | [![Paper](https://img.shields.io/badge/Paper-blue)](https://arxiv.org/abs/2611.19155) | Email Reply Generation |
 
 ## Related Workshops
 
